@@ -78,7 +78,7 @@ absolute mAP alone.
 
 ## License
 
-To be determined at release. Please open an issue if you need the terms before then.
+本数据集采用 CC BY-NC-SA 4.0 协议，详见根目录下的 LICENSE 文件。
 
 ## Citation
 
